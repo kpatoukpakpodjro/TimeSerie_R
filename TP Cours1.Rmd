@@ -1,0 +1,87 @@
+---
+title: "R Notebook"
+output: html_notebook
+---
+
+
+```{r}
+install.packages('fpp2', dependencies = TRUE)
+
+```
+
+
+```{r}
+library(fpp2)
+
+autoplot(usmelec)       # Consommation électrique US
+
+```
+
+```{r}
+library(forecast)
+
+y <- usmelec
+
+lambda <- BoxCox.lambda(y)
+y_bc <- BoxCox(y, lambda)
+
+autoplot(y_bc)
+
+
+```
+
+```{r}
+lambda
+
+```
+
+```{r}
+dgoog <- diff(goog)
+
+```
+
+
+
+```{r}
+# Corrélogramme (ACF)
+acf(dgoog, main = "ACF des rendements log de Google")
+
+```
+
+```{r}
+
+autoplot(dgoog)
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
